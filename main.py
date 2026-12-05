@@ -1,16 +1,17 @@
 import collections
 from typing import List
 
-#Flood Fill
+# Number of Islands
 class Solution:
-    def floodFill(self, image: List[List[int]], sr: int, sc: int, color: int) -> List[List[int]]:
+    def numIslands(self, grid: List[List[str]]) -> int:
 
 
+grid = [
+    ["0","1","1","1","0"],
+    ["0","1","0","1","0"],
+    ["1","1","0","0","0"],
+    ["0","0","0","0","0"]
+  ]
+# Output: 1
 
-image = [[1, 1, 1], [1, 1, 0], [1, 0, 1]]
-sr = 1
-sc = 1
-color = 2
-#[[2,2,2],[2,2,0],[2,0,1]]
-
-print(Solution().floodFill(image, sr, sc, color))
+print(Solution().numIslands(grid))

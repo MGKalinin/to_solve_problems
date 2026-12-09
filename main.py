@@ -1,21 +1,19 @@
 import collections
 from typing import List
 
-from IPython.core.magics.code import range_re  # лишний автоимпорт, можно удалить
 
-
-# Max Area of Island
+# Number of Islands
 class Solution:
-    def maxAreaOfIsland(self, grid: List[List[int]]) -> int:
+    def numIslands(self, grid: List[List[str]]) -> int:
 
 
 grid = [
-  [0,1,1,0,1],
-  [1,0,1,0,1],
-  [0,1,1,0,1],
-  [0,1,0,0,1]
-]
+    ["0","1","1","1","0"],
+    ["0","1","0","1","0"],
+    ["1","1","0","0","0"],
+    ["0","0","0","0","0"]
+  ]
 
-# Output: 6
+# Output: 1
 
-print(Solution().maxAreaOfIsland(grid))
+print(Solution().numIslands(grid))

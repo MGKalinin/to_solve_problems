@@ -2,18 +2,18 @@ import collections
 from typing import List
 
 
-# Number of Islands
+# Max Area of Island
 class Solution:
-    def numIslands(self, grid: List[List[str]]) -> int:
+    def maxAreaOfIsland(self, grid: List[List[int]]) -> int:
+
 
 
 grid = [
-    ["0","1","1","1","0"],
-    ["0","1","0","1","0"],
-    ["1","1","0","0","0"],
-    ["0","0","0","0","0"]
-  ]
+    [0, 1, 1, 0, 1],
+    [1, 0, 1, 0, 1],
+    [0, 1, 1, 0, 1],
+    [0, 1, 0, 0, 1]
+]
 
-# Output: 1
-
-print(Solution().numIslands(grid))
+# Output: 6
+print(Solution().maxAreaOfIsland(grid))

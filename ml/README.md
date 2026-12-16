@@ -8,22 +8,23 @@
 
 ## Практика Classic ML
 
-| Тема Шмидта | Задача Deep-ML (кликабельная ссылка) | Комментарий |
-| --- | --- | --- |
-| [Метрики классификации — бинарный F1](https://schmidtml.ru/ai/ml/classic.html#classification_metrics) | [№91 — F1](https://www.deep-ml.com/problems/91) ✅ | Выполнено. Проверка влияния FP и FN на F1 и случая без положительных предсказаний. |
-| [Вероятность классификации — ROC AUC](https://schmidtml.ru/ai/ml/classic.html#probability_clf) | [№277 — ROC AUC](https://www.deep-ml.com/problems/277) | Расчёт площади под ROC-кривой по скорам модели и обработка одинаковых скоров. |
+| Тема Шмидта | Задача Deep-ML (кликабельная ссылка)                                                                | Комментарий |
+| --- |-----------------------------------------------------------------------------------------------------| --- |
+| [Метрики классификации — бинарный F1](https://schmidtml.ru/ai/ml/classic.html#classification_metrics) | [№91 — F1](https://www.deep-ml.com/problems/91) ✅ Закрыта                                           | Выполнено. Проверка влияния FP и FN на F1 и случая без положительных предсказаний. |
+| [Вероятность классификации — ROC AUC](https://schmidtml.ru/ai/ml/classic.html#probability_clf) | [№277 — ROC AUC](https://www.deep-ml.com/problems/277)                                              | Расчёт площади под ROC-кривой по скорам модели и обработка одинаковых скоров. |
 | [Логистическая регрессия — обучение](https://schmidtml.ru/ai/ml/classic.html#logistic_regression) | [№106 — обучение логистической регрессии градиентным спуском](https://www.deep-ml.com/problems/106) | Связка сигмоиды, кросс-энтропии и шага градиентного спуска в одном коде. |
-| [Критерии ветвления](https://schmidtml.ru/ai/ml/classic.html#decision_tree_criteria) | [№138 — лучшее разбиение по Джини](https://www.deep-ml.com/problems/138) | Перебор признаков и порогов по снижению взвешенной нечистоты Джини. |
-| [KMeans](https://schmidtml.ru/ai/ml/classic.html#kmeans) | [№17 — алгоритм K-Means](https://www.deep-ml.com/problems/17) | Чередование назначения точек и пересчёта центроидов; классика ML-лайвкодинга. |
-| [PCA](https://schmidtml.ru/ai/ml/classic.html#pca) | [№19 — метод главных компонент](https://www.deep-ml.com/problems/19) | Центрирование, ковариационная матрица, собственные векторы и проекция. |
+| [Критерии ветвления](https://schmidtml.ru/ai/ml/classic.html#decision_tree_criteria) | [№138 — лучшее разбиение по Джини](https://www.deep-ml.com/problems/138)                            | Перебор признаков и порогов по снижению взвешенной нечистоты Джини. |
+| [KMeans](https://schmidtml.ru/ai/ml/classic.html#kmeans) | [№17 — алгоритм K-Means](https://www.deep-ml.com/problems/17)                                       | Чередование назначения точек и пересчёта центроидов; классика ML-лайвкодинга. |
+| [PCA](https://schmidtml.ru/ai/ml/classic.html#pca) | [№19 — метод главных компонент](https://www.deep-ml.com/problems/19)                                | Центрирование, ковариационная матрица, собственные векторы и проекция. |
 
 ## Практика Deep ML
 
-| Тема Шмидта | Задача Deep-ML (кликабельная ссылка) | Комментарий |
-| --- | --- | --- |
-| [Функции активации — Softmax](https://schmidtml.ru/ai/ml/dl.html#activation-functions) | [№23 — Softmax Activation Function](https://www.deep-ml.com/problems/23) | Численная стабильность (вычитание `max(x)` до `exp`) — частая ловушка на лайвкодинге. |
-| [Backpropagation](https://schmidtml.ru/ai/ml/dl.html#backpropagation) | [№25 — Single Neuron with Backpropagation](https://www.deep-ml.com/problems/25) | Forward, MSE, chain rule и обновление весов руками — закрепляет механику обучения. |
-| [Adam](https://schmidtml.ru/ai/ml/dl.html#adam) | [№49 — Implement Adam Optimization Algorithm](https://www.deep-ml.com/problems/49) | Первый и второй моменты (`m`, `v`) плюс bias correction на первых шагах. |
-| [Batch Normalization](https://schmidtml.ru/ai/ml/dl.html#batchnorm) | [№115 — Batch Normalization for BCHW Input](https://www.deep-ml.com/problems/115) | Оси усреднения, `running_mean`/`running_var` и разница между `train` и `eval`. |
-| [Self-Attention](https://schmidtml.ru/ai/ml/dl.html#self-attention) | [№53 — Implement Self-Attention Mechanism](https://www.deep-ml.com/problems/53) | Мастхэв на DL-собесах: `Q, K, V`, деление на $\sqrt{d_k}$, `softmax` и умножение на `V`. |
-| [Multi-Head Attention](https://schmidtml.ru/ai/ml/dl.html#multi-head-attention) | [№94 — Implement Multi-Head Attention](https://www.deep-ml.com/problems/94) | Проекции, разбиение на головы (`reshape`/`transpose`), параллельный attention и конкатенация. |
+| Тема Шмидта | Задача Deep-ML (кликабельная ссылка)                                                                                          | Комментарий |
+| --- |-------------------------------------------------------------------------------------------------------------------------------| --- |
+| [Функции активации — Softmax](https://schmidtml.ru/ai/ml/dl.html#activation-functions) | [№23 — Softmax Activation Function](https://www.deep-ml.com/problems/23)                                                      | Численная стабильность (вычитание `max(x)` до `exp`) — частая ловушка на лайвкодинге. |
+| [Прямой и обратный проход](https://schmidtml.ru/ai/ml/dl.html#forward_backward) | [Lab №13 — PyTorch: Build a Complete Training Loop](https://www.deep-ml.com/labs/13) <br>✅ 16.12.2026<br>повторить 18.12.2026 | Полный цикл обучения на PyTorch (MNIST): `DataLoader`, `model.train()`, `zero_grad`/`backward`/`step`, валидация с `model.eval()` и `torch.no_grad()`. |
+| [Backpropagation](https://schmidtml.ru/ai/ml/dl.html#backpropagation) | [№25 — Single Neuron with Backpropagation](https://www.deep-ml.com/problems/25)                                               | Forward, MSE, chain rule и обновление весов руками — закрепляет механику обучения. |
+| [Adam](https://schmidtml.ru/ai/ml/dl.html#adam) | [№49 — Implement Adam Optimization Algorithm](https://www.deep-ml.com/problems/49)                                            | Первый и второй моменты (`m`, `v`) плюс bias correction на первых шагах. |
+| [Batch Normalization](https://schmidtml.ru/ai/ml/dl.html#batchnorm) | [№115 — Batch Normalization for BCHW Input](https://www.deep-ml.com/problems/115)                                             | Оси усреднения, `running_mean`/`running_var` и разница между `train` и `eval`. |
+| [Self-Attention](https://schmidtml.ru/ai/ml/dl.html#self-attention) | [№53 — Implement Self-Attention Mechanism](https://www.deep-ml.com/problems/53)                                               | Мастхэв на DL-собесах: `Q, K, V`, деление на $\sqrt{d_k}$, `softmax` и умножение на `V`. |
+| [Multi-Head Attention](https://schmidtml.ru/ai/ml/dl.html#multi-head-attention) | [№94 — Implement Multi-Head Attention](https://www.deep-ml.com/problems/94)                                                   | Проекции, разбиение на головы (`reshape`/`transpose`), параллельный attention и конкатенация. |

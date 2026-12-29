@@ -11,7 +11,7 @@ NeetCode 150 — это исходный Blind 75 и ещё 75 задач. Тр�
 - Рабочий цикл: **две лёгкие задачи → одна задача текущего более сложного паттерна**.
 - Сложную задачу бери после нескольких задач того же раздела и не более одной за учебную сессию.
 - После решения с разбором переходи дальше, но ставь повтор через 3–7 дней.
-- В текущем составе: **30 лёгких, 101 средняя и 21 сложная задача**. Лёгкие здесь служат разминкой и закреплением, а не отдельной обязательной очередью.
+- В текущем составе: **29 лёгких, 101 средняя и 21 сложная задача**. Лёгкие здесь служат разминкой и закреплением, а не отдельной обязательной очередью.
 
 ## Как вести статус
 
@@ -37,7 +37,7 @@ NeetCode 150 — это исходный Blind 75 и ещё 75 задач. Тр�
 | Heap / Priority Queue | 7 | 2 | 4 | 1 |
 | Backtracking | 10 | 0 | 9 | 1 |
 | Tries | 3 | 0 | 2 | 1 |
-| Graphs | 15 | 2 | 12 | 1 |
+| Graphs | 14 | 1 | 12 | 1 |
 | Advanced Graphs | 6 | 0 | 3 | 3 |
 | 1-D Dynamic Programming | 12 | 2 | 10 | 0 |
 | 2-D Dynamic Programming | 11 | 0 | 7 | 4 |
@@ -45,7 +45,7 @@ NeetCode 150 — это исходный Blind 75 и ещё 75 задач. Тр�
 | Intervals | 6 | 1 | 4 | 1 |
 | Math & Geometry | 8 | 2 | 6 | 0 |
 | Bit Manipulation | 7 | 5 | 2 | 0 |
-| **Итого** | **152** | **30** | **101** | **21** |
+| **Итого** | **151** | **29** | **101** | **21** |
 
 ## Arrays & Hashing — 9
 
@@ -176,13 +176,12 @@ NeetCode 150 — это исходный Blind 75 и ещё 75 задач. Тр�
 | 78 | [Design Add And Search Words Data Structure](https://neetcode.io/problems/design-word-search-data-structure/question?list=neetcode150) | 🟡 Средняя | Не начата |  |  |  |  |
 | 79 | [Word Search II](https://neetcode.io/problems/search-for-word-ii/question?list=neetcode150) | 🔴 Сложная | Не начата |  |  |  |  |
 
-## Graphs — 15
+## Graphs — 14
 
 | № | Задача | Сложность | Статус     |                                              Дата                                               | Степень помощи                                               |     Повторить      | Заметка          |
 |:--:|:--|:--:|:-----------|:-----------------------------------------------------------------------------------------------:|:-------------------------------------------------------------|:------------------:|:-----------------|
 | 80 | [Number of Islands](https://neetcode.io/problems/count-number-of-islands/question?list=neetcode150) | 🟡 Средняя | ✅ Закрыта  | ✗ 15.10.2026 <br> ✗ 16.10.2026<br>✗ 18.10.2026<br>✅ 05.12.2026<br>✅ 09.12.2026 <br>✅ 11.12.2026 | без подсказок                                                |        нет         |  |
 | 80.1 | [Flood Fill](https://neetcode.io/problems/flood-fill/question) | 🟢 Лёгкая | ✅ Закрыта  |                  ✗ 19.10.2026 <br>✗ 20.10.2026<br>✅ 22.10.2026<br>✅ 31.10.2026                  | без подсказок                                                |        нет         | Контрольный повтор: 14 минут, самостоятельно |
-| 80.2 | [Island Perimeter](https://neetcode.io/problems/island-perimeter/question?list=neetcode250) | 🟢 Лёгкая | in progress |                                          ✗ 27.10.2026                                           |                                                              |         да         | Решить через BFS |
 | 81 | [Max Area of Island](https://neetcode.io/problems/max-area-of-island/question?list=neetcode150) | 🟡 Средняя | ✅ Закрыта  |                         ✗ 06.12.2026 <br>✗ 12.12.2026 <br>✅ 14.12.2026                          | без подсказок- сам нашёл не посчитал первую найденную клетку | нет  | |
 | 82 | [Clone Graph](https://neetcode.io/problems/clone-graph/question?list=neetcode150) | 🟡 Средняя | Не начата  |                                                                                                 |                                                              |                    |                  |
 | 83 | [Walls And Gates (Islands and Treasure)](https://neetcode.io/problems/islands-and-treasure/question?list=neetcode150) | 🟡 Средняя |in progress            |                                                                                                 |                                                              |                    |                  |

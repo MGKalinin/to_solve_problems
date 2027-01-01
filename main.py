@@ -6,8 +6,7 @@ from typing import List, Optional
 # 83 Islands and Treasure
 class Solution:
     def islandsAndTreasure(self, grid: List[List[int]]) -> None:
-
-
+        pass
 
 grid = [
     [2147483647, -1, 0, 2147483647],
